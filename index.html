@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TRIACLIP – Jasa Repurposing Konten Video Pendek</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--bg:#fff;--bg2:#f2faf5;--card:#fff;--tx:#0f2a1d;--mu:#5a6f63;--bd:#dcebe2;--g:#22c55e;--gl:#dcfce7;--gd:#14532d;--gd2:#166534;--sh:0 10px 30px rgba(20,83,45,.08);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1510;--bg2:#10201a;--card:#13261d;--tx:#eaf6ee;--mu:#9bb3a5;--bd:#1f3a2c;--gl:#173a26;--sh:0 10px 30px rgba(0,0,0,.35)}}
+:root[data-theme="dark"]{--bg:#0b1510;--bg2:#10201a;--card:#13261d;--tx:#eaf6ee;--mu:#9bb3a5;--bd:#1f3a2c;--gl:#173a26;--sh:0 10px 30px rgba(0,0,0,.35)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(80px + env(safe-area-inset-top,0px))}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--tx);line-height:1.6;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+img,svg{max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:84px 0}
+.alt{background:var(--bg2)}
+.tag{display:inline-block;background:var(--gl);color:var(--gd2);font-weight:700;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;padding:6px 14px;border-radius:99px}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .tag{color:#86efac}}
+h1,h2,h3{line-height:1.2;margin:0}
+h2{font-size:clamp(1.7rem,3.5vw,2.5rem);font-weight:800;margin:14px 0 10px}
+.head{text-align:center;max-width:640px;margin:0 auto 48px}
+.head p{color:var(--mu);margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:700;padding:13px 26px;border-radius:12px;border:2px solid transparent;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.btn-p{background:var(--gd);color:#fff;box-shadow:0 8px 20px rgba(20,83,45,.25)}
+.btn-p:hover{background:var(--gd2);transform:translateY(-3px);box-shadow:0 12px 26px rgba(20,83,45,.32)}
+.btn-o{background:transparent;color:var(--tx);border-color:var(--gd)}
+.btn-o:hover{background:var(--gl);transform:translateY(-3px)}
+/* nav */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--bd)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.3rem;letter-spacing:.02em}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--gd);display:grid;place-items:center}
+.logo b{color:var(--g)}
+.menu{display:flex;gap:26px;align-items:center}
+.menu a:not(.btn){font-weight:600;font-size:.94rem;color:var(--mu);transition:color .2s}
+.menu a:not(.btn):hover{color:var(--g)}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:8px;color:var(--tx)}
+@media(max-width:900px){
+.burger{display:block}
+.menu{position:absolute;left:0;right:0;top:70px;background:var(--bg);flex-direction:column;align-items:stretch;padding:18px 20px 24px;gap:16px;border-bottom:1px solid var(--bd);display:none}
+.menu.open{display:flex}
+}
+/* hero */
+.hero{padding:70px 0 90px;background:radial-gradient(900px 420px at 85% -10%,var(--gl),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.1rem,4.6vw,3.4rem);font-weight:800;margin:18px 0}
+.hero h1 span{color:var(--g)}
+.hero p{color:var(--mu);font-size:1.05rem;max-width:540px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.stats{display:flex;gap:30px;margin-top:36px;flex-wrap:wrap}
+.stats b{display:block;font-size:1.5rem;color:var(--gd2)}
+.stats small{color:var(--mu)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .stats b{color:#86efac}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}}
+.vis{background:var(--card);border:1px solid var(--bd);border-radius:22px;padding:20px;box-shadow:var(--sh)}
+.vbar{display:flex;gap:6px;margin-bottom:14px}
+.vbar span{width:10px;height:10px;border-radius:50%;background:var(--bd)}
+.vbar span:first-child{background:var(--g)}
+.src{height:92px;border-radius:12px;background:linear-gradient(135deg,var(--gd),#1f7a45);position:relative;display:grid;place-items:center;color:#fff;font-weight:700;font-size:.85rem}
+.src em{position:absolute;right:10px;bottom:8px;font-style:normal;font-size:.72rem;opacity:.8}
+.tl{position:relative;margin:16px 0;height:46px;border-radius:10px;background:var(--bg2);border:1px solid var(--bd);overflow:hidden}
+.tl i{position:absolute;top:6px;bottom:6px;border-radius:6px;background:var(--g);opacity:.9;animation:pulse 3s ease-in-out infinite}
+.tl i:nth-child(2){animation-delay:.5s}.tl i:nth-child(3){animation-delay:1s}.tl i:nth-child(4){animation-delay:1.5s}
+.tl u{position:absolute;top:0;bottom:0;width:2px;background:var(--gd);animation:scan 5s linear infinite}
+@keyframes pulse{50%{opacity:.45}}
+@keyframes scan{from{left:0}to{left:100%}}
+.arrow{text-align:center;color:var(--g);font-weight:800;margin:4px 0 12px;animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(5px)}}
+.clips{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.clip{aspect-ratio:9/14;border-radius:12px;background:linear-gradient(160deg,var(--gl),var(--bg2));border:1px solid var(--bd);position:relative;display:flex;align-items:flex-end;padding:8px;transition:transform .3s}
+.clip:hover{transform:translateY(-6px) rotate(-2deg)}
+.clip::before{content:"▶";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;background:var(--gd);color:#fff;font-size:.65rem;display:grid;place-items:center}
+.clip span{font-size:.62rem;font-weight:700;background:var(--gd);color:#fff;padding:2px 7px;border-radius:6px;position:relative}
+/* cards */
+.grid{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:980px){.g3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.g3{grid-template-columns:1fr}section{padding:64px 0}}
+.g3.g2{grid-template-columns:repeat(2,1fr);max-width:820px;margin:0 auto}
+@media(max-width:640px){.g3.g2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:28px;transition:transform .3s,box-shadow .3s,border-color .3s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--sh);border-color:var(--g)}
+.ico{width:50px;height:50px;border-radius:14px;background:var(--gl);display:grid;place-items:center;font-size:1.5rem;margin-bottom:16px}
+.card h3{font-size:1.15rem;margin-bottom:8px}
+.card p{margin:0;color:var(--mu);font-size:.95rem}
+.link{display:inline-block;margin-top:14px;font-weight:700;color:var(--gd2);font-size:.9rem}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .link{color:#86efac}}
+/* steps */
+.steps{grid-template-columns:repeat(4,1fr)}
+@media(max-width:980px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.steps{grid-template-columns:1fr}}
+.step .n{width:44px;height:44px;border-radius:50%;background:var(--gd);color:#fff;font-weight:800;display:grid;place-items:center;margin-bottom:14px}
+/* pricing */
+.price{display:flex;flex-direction:column;position:relative}
+.price.pop{border:2px solid var(--g);box-shadow:var(--sh)}
+.badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--gd);color:#fff;font-size:.72rem;font-weight:700;padding:4px 14px;border-radius:99px;white-space:nowrap}
+.price .nm{font-weight:800;letter-spacing:.08em;color:var(--g);font-size:.9rem}
+.price .amt{font-size:2.1rem;font-weight:800;margin:6px 0 2px}
+.price .amt small{font-size:.85rem;color:var(--mu);font-weight:500}
+.price .for{color:var(--mu);font-size:.88rem;margin-bottom:16px}
+.price ul{list-style:none;padding:0;margin:0 0 24px;flex:1}
+.price li{padding:7px 0 7px 28px;position:relative;font-size:.94rem;border-bottom:1px dashed var(--bd)}
+.price li::before{content:"✓";position:absolute;left:0;color:var(--g);font-weight:800}
+.price .btn{width:100%}
+/* portfolio */
+.ba{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;margin:12px 0 16px}
+.ba b{display:block;font-size:.68rem;color:var(--mu);text-transform:uppercase;letter-spacing:.06em;margin-bottom:5px}
+.before{height:70px;border-radius:10px;background:linear-gradient(135deg,var(--gd),#2a8a52);display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:700}
+.after{display:flex;gap:5px;height:70px}
+.after i{flex:1;border-radius:8px;background:linear-gradient(160deg,var(--g),var(--gd2));transition:transform .3s}
+.card:hover .after i{transform:translateY(-4px)}
+.card:hover .after i:nth-child(2){transform:translateY(-8px)}
+.ba>span{color:var(--g);font-weight:800;font-size:1.3rem}
+.port-note{text-align:center;color:var(--mu);font-size:.85rem;margin-top:24px}
+/* keunggulan */
+.why{display:flex;gap:14px;align-items:flex-start}
+.why .ico{margin:0;flex:none;width:44px;height:44px;font-size:1.2rem}
+.why h3{font-size:1rem;margin-bottom:2px}
+/* testi */
+.stars{color:#f5b301;letter-spacing:2px;margin-bottom:10px}
+.who{display:flex;gap:12px;align-items:center;margin-top:18px}
+.av{width:42px;height:42px;border-radius:50%;background:var(--gd);color:#fff;display:grid;place-items:center;font-weight:800}
+.who small{display:block;color:var(--mu)}
+/* faq */
+.faq{max-width:780px;margin:0 auto}
+details{background:var(--card);border:1px solid var(--bd);border-radius:14px;margin-bottom:12px;transition:border-color .2s}
+details[open]{border-color:var(--g)}
+summary{cursor:pointer;padding:18px 22px;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--g);font-size:1.4rem;line-height:1;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0;padding:0 22px 20px;color:var(--mu)}
+/* cta band */
+.band{background:var(--gd);color:#fff;border-radius:26px;padding:56px 28px;text-align:center}
+.band h2{color:#fff;margin-top:0}
+.band p{opacity:.85;max-width:520px;margin:0 auto 26px}
+.band .btn{background:#fff;color:var(--gd)}
+.band .btn:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(0,0,0,.25)}
+/* footer */
+footer{background:#0b2417;color:#cfe5d6;padding:60px 0 0}
+.fg{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:36px}
+@media(max-width:900px){.fg{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.fg{grid-template-columns:1fr}}
+footer h4{color:#fff;margin:0 0 14px}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:9px;font-size:.92rem}
+footer a:hover{color:#4ade80}
+footer p{font-size:.92rem;margin:12px 0 0}
+footer .logo{color:#fff}
+.copy{border-top:1px solid #1d3a2a;margin-top:44px;padding:20px 0;text-align:center;font-size:.85rem;color:#8fb09b}
+/* wa float */
+.wa{position:fixed;right:max(20px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:70;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px rgba(37,211,102,.45);transition:transform .25s;animation:ring 2.6s infinite}
+.wa:hover{transform:scale(1.1)}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%,100%{box-shadow:0 0 0 18px rgba(37,211,102,0)}}
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap nav">
+<a href="#beranda" class="logo"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M5 5l14 14M5 19L19 5"/><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/></svg></i><span>TRIA<b>CLIP</b></span></a>
+<button class="burger" id="burger" aria-label="Menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="menu" id="menu">
+<a href="#beranda">Beranda</a><a href="#layanan">Layanan</a><a href="#cara-kerja">Cara Kerja</a><a href="#harga">Paket Harga</a><a href="#tentang">Tentang Kami</a><a href="#kontak">Kontak</a>
+<a class="btn btn-p" data-wa="umum" target="_blank" rel="noopener">Pesan Sekarang</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero" id="beranda">
+<div class="wrap">
+<div class="rv">
+<span class="tag">Jasa Content Repurposing</span>
+<h1>Ubah Konten Panjang Menjadi <span>Konten Pendek</span> yang Lebih Berdampak.</h1>
+<p>Jangan biarkan konten panjangmu hanya menjadi arsip. TRIACLIP membantu mengubah video panjang menjadi konten pendek yang menarik, profesional, dan siap dipublikasikan di media sosial.</p>
+<div class="cta">
+<a class="btn btn-p" data-wa="mulai" target="_blank" rel="noopener">Mulai Sekarang</a>
+<a class="btn btn-o" href="#layanan">Lihat Layanan</a>
+</div>
+<div class="stats"><div><b>1 → 10+</b><small>Klip dari satu video</small></div><div><b>3 Platform</b><small>TikTok, Reels, Shorts</small></div><div><b>Siap Posting</b><small>Subtitle &amp; format pas</small></div></div>
+</div>
+<div class="vis rv" aria-hidden="true">
+<div class="vbar"><span></span><span></span><span></span></div>
+<div class="src">▶ Podcast_Episode_Full.mp4<em>01:24:30</em></div>
+<div class="tl"><i style="left:6%;width:12%"></i><i style="left:30%;width:9%"></i><i style="left:52%;width:14%"></i><i style="left:76%;width:10%"></i><u></u></div>
+<div class="arrow">✂ dipotong menjadi ▼</div>
+<div class="clips"><div class="clip"><span>0:45</span></div><div class="clip"><span>0:32</span></div><div class="clip"><span>1:00</span></div><div class="clip"><span>0:28</span></div></div>
+</div>
+</div>
+</section>
+
+<section id="layanan" class="alt">
+<div class="wrap">
+<div class="head rv"><span class="tag">Layanan</span><h2>Semua yang Kamu Butuhkan untuk Konten Pendek</h2><p>Dari pemotongan sampai siap unggah, kami tangani seluruh prosesnya.</p></div>
+<div class="grid g3" id="services"></div>
+</div>
+</section>
+
+<section id="cara-kerja">
+<div class="wrap">
+<div class="head rv"><span class="tag">Cara Kerja</span><h2>Pesan dalam 4 Langkah Mudah</h2><p>Tanpa ribet, semua proses lewat WhatsApp.</p></div>
+<div class="grid steps" id="steps"></div>
+</div>
+</section>
+
+<section id="harga" class="alt">
+<div class="wrap">
+<div class="head rv"><span class="tag">Paket Harga</span><h2>Pilih Paket yang Sesuai Kebutuhanmu</h2><p>Harga transparan dan bisa disesuaikan. Pembayaran dikonfirmasi langsung via WhatsApp.</p></div>
+<div class="grid g3 g2" id="plans" style="align-items:stretch"></div>
+</div>
+</section>
+
+<section id="keunggulan">
+<div class="wrap">
+<div class="head rv"><span class="tag">Keunggulan</span><h2>Kenapa Memilih TRIACLIP?</h2></div>
+<div class="grid g3" id="why"></div>
+</div>
+</section>
+
+<section id="portfolio" class="alt">
+<div class="wrap">
+<div class="head rv"><span class="tag">Portfolio</span><h2>Dari Video Panjang ke Klip yang Menarik</h2><p>Contoh hasil sebelum dan sesudah.</p></div>
+<div class="grid g3" id="port" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))"></div>
+<p class="port-note">Visual di atas adalah contoh. Ganti dengan video atau gambar portfolio aslimu di bagian PORTFOLIO pada CONFIG.</p>
+</div>
+</section>
+
+<section id="testimoni">
+<div class="wrap">
+<div class="head rv"><span class="tag">Testimoni</span><h2>Kata Mereka tentang TRIACLIP</h2></div>
+<div class="grid g3" id="testi"></div>
+</div>
+</section>
+
+<section id="tentang" class="alt">
+<div class="wrap">
+<div class="head rv"><span class="tag">Tentang Kami</span><h2>Partner Repurposing Konten Kamu</h2>
+<p>TRIACLIP adalah layanan jasa repurposing konten digital untuk kreator, influencer, pemilik bisnis, perusahaan, dan personal brand. Kami mengubah podcast, webinar, interview, live streaming, dan video YouTube menjadi video pendek yang menjangkau lebih banyak audiens.</p></div>
+</div>
+</section>
+
+<section id="faq">
+<div class="wrap">
+<div class="head rv"><span class="tag">FAQ</span><h2>Pertanyaan yang Sering Diajukan</h2></div>
+<div class="faq" id="faq"></div>
+</div>
+</section>
+
+<section id="kontak" style="padding-top:20px">
+<div class="wrap">
+<div class="band rv">
+<h2>Siap Membuat Konten Panjangmu Lebih Berdampak?</h2>
+<p>Konsultasikan kebutuhanmu langsung dengan admin TRIACLIP lewat WhatsApp.</p>
+<a class="btn" data-wa="konsultasi" target="_blank" rel="noopener">💬 Konsultasi via WhatsApp</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="fg">
+<div><a href="#beranda" class="logo"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M5 5l14 14M5 19L19 5"/><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/></svg></i><span>TRIA<b>CLIP</b></span></a><p>Jasa repurposing konten digital yang mengubah video panjang menjadi konten pendek profesional, siap tayang di berbagai media sosial.</p></div>
+<div><h4>Navigasi</h4><ul><li><a href="#beranda">Beranda</a></li><li><a href="#layanan">Layanan</a></li><li><a href="#cara-kerja">Cara Kerja</a></li><li><a href="#harga">Paket Harga</a></li><li><a href="#tentang">Tentang Kami</a></li><li><a href="#kontak">Kontak</a></li></ul></div>
+<div><h4>Layanan</h4><ul><li>Video Short-Form Editing</li><li>Podcast Repurposing</li><li>Subtitle &amp; Caption</li><li>Visual Content Editing</li><li>Social Media Ready Content</li></ul></div>
+<div><h4>Kontak</h4><ul><li><a data-wa="umum" target="_blank" rel="noopener">WhatsApp: 0856-9393-6748</a></li><li><a data-wa="konsultasi" target="_blank" rel="noopener">Konsultasi Gratis</a></li></ul></div>
+</div>
+<div class="copy">© 2026 TRIACLIP. All Rights Reserved.</div>
+</div>
+</footer>
+
+<a class="wa" data-wa="umum" target="_blank" rel="noopener" aria-label="Chat WhatsApp">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.300 1.200-1.800 1.200-.5.100-1.100.1-1.800-.1a14 14 0 0 1-5.400-4.800c-.4-.6-1.400-1.800-1.400-3.400 0-1.600.8-2.300 1.100-2.700.3-.3.600-.4.800-.4h.6c.2 0 .4 0 .6.500l.9 2c.1.200.1.400 0 .6l-.4.600-.4.400c-.1.200-.3.400-.1.700.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.7-.1l.9-1.100c.2-.3.400-.2.700-.1l1.900.9c.3.100.5.200.6.300.1.200.1.800-.1 1.400z"/></svg>
+</a>
+
+<script>
+/* ===== CONFIG: ubah harga, teks, portfolio & testimoni di sini ===== */
+const CONFIG = {
+  wa: "6285693936748",
+  plans: [
+    {key:"basic", name:"BASIC", price:"Rp 150.000", note:"Cocok untuk pemula", items:["3 video pendek","Editing dasar","Subtitle sederhana","Format TikTok, Reels, dan Shorts"],
+     msg:"Halo TRIACLIP, saya tertarik memesan Paket Basic. Bisa berikan informasi lebih lanjut mengenai proses pemesanan dan pembayarannya?"},
+    {key:"standard", name:"STANDARD", price:"Rp 250.000", note:"Cocok untuk kreator konten", pop:true, items:["5 video pendek","Editing profesional","Subtitle dan animasi teks","Transisi dan efek visual"],
+     msg:"Halo TRIACLIP, saya ingin memesan Paket Standard. Mohon informasi lebih lanjut."}
+  ],
+  msgs:{
+    umum:"Halo TRIACLIP, saya ingin bertanya mengenai layanan repurposing konten.",
+    mulai:"Halo TRIACLIP, saya ingin mulai mengubah video panjang saya menjadi konten pendek. Bisa dibantu?",
+    konsultasi:"Halo TRIACLIP, saya ingin berkonsultasi mengenai kebutuhan konten saya.",
+    "Video Short-Form Editing":"Halo TRIACLIP, saya tertarik dengan layanan Video Short-Form Editing. Mohon informasi lebih lanjut.",
+    "Podcast Repurposing":"Halo TRIACLIP, saya tertarik dengan layanan Podcast Repurposing. Mohon informasi lebih lanjut.",
+    "Subtitle & Caption":"Halo TRIACLIP, saya tertarik dengan layanan Subtitle & Caption. Mohon informasi lebih lanjut.",
+    "Visual Content Editing":"Halo TRIACLIP, saya tertarik dengan layanan Visual Content Editing. Mohon informasi lebih lanjut.",
+    "Social Media Ready Content":"Halo TRIACLIP, saya tertarik dengan layanan Social Media Ready Content. Mohon informasi lebih lanjut."
+  },
+  services:[
+    ["✂️","Video Short-Form Editing","Mengubah video panjang menjadi video pendek untuk TikTok, Instagram Reels, dan YouTube Shorts."],
+    ["🎙️","Podcast Repurposing","Mengolah rekaman podcast menjadi beberapa klip pendek yang menarik."],
+    ["💬","Subtitle & Caption","Menambahkan subtitle yang menarik, jelas, dan mudah dipahami."],
+    ["✨","Visual Content Editing","Mengolah video dengan transisi, efek visual, dan tampilan profesional."],
+    ["📱","Social Media Ready Content","Menghasilkan konten dengan format dan ukuran yang sesuai untuk berbagai platform media sosial."]
+  ],
+  steps:[["Pilih Paket","Pelanggan memilih paket layanan yang tersedia."],["Hubungi Admin","Klik tombol WhatsApp untuk melakukan pemesanan."],["Kirim Materi","Pelanggan mengirimkan video panjang atau materi yang ingin diolah."],["Terima Hasil","Konten pendek yang sudah selesai diedit akan dikirimkan kepada pelanggan."]],
+  why:[["⏱️","Menghemat waktu produksi konten"],["🎬","Hasil editing profesional"],["🚀","Konten siap dipublikasikan"],["🌐","Mendukung berbagai platform media sosial"],["💚","Proses pemesanan mudah melalui WhatsApp"],["📈","Membantu meningkatkan konsistensi publikasi konten"]],
+  /* Ganti 'before' & 'after' dengan <img> atau <video> asli jika sudah ada */
+  PORTFOLIO:[["Podcast Panjang → Klip Pendek","Podcast 1 jam","5 klip"],["Wawancara → Konten Reels","Interview 40 menit","4 Reels"],["Video Edukasi → YouTube Shorts","Edukasi 25 menit","3 Shorts"],["Video Promosi → Konten TikTok","Promo 10 menit","3 TikTok"]],
+  testi:[["Rina Putri","Content Creator","Hasilnya rapi dan subtitle-nya enak dibaca. Posting jadi lebih konsisten, tidak lagi kehabisan stok konten."],["Dimas Pratama","Host Podcast","Satu episode podcast jadi banyak klip menarik. Prosesnya cepat dan komunikasinya mudah lewat WhatsApp."],["Sinta Wulandari","Pemilik Bisnis","Video promosi kami tampil lebih profesional. Sangat membantu untuk konten TikTok dan Reels."]],
+  faq:[
+    ["Apa itu jasa content repurposing?","Content repurposing adalah proses mengolah satu konten panjang, seperti podcast atau webinar, menjadi beberapa konten pendek yang siap dibagikan di berbagai platform."],
+    ["Video apa saja yang bisa diedit?","Podcast, webinar, interview, live streaming, video YouTube, video edukasi, dan video promosi bisnis."],
+    ["Berapa lama proses pengerjaan?","Lama pengerjaan bergantung pada paket dan durasi materi. Estimasi waktu akan diinformasikan admin saat pemesanan. Paket Premium mendapat prioritas."],
+    ["Apakah bisa request gaya editing?","Bisa. Kamu dapat mengirim referensi gaya, warna, atau font yang diinginkan, dan kami akan menyesuaikannya."],
+    ["Bagaimana cara melakukan pemesanan?","Pilih paket, klik tombol Pesan Paket Ini, lalu kamu akan diarahkan ke WhatsApp admin. Kirim materi video dan tunggu hasilnya."],
+    ["Bagaimana proses pembayaran?","Pembayaran dikonfirmasi langsung dengan admin melalui WhatsApp. Detail metode pembayaran akan diberikan saat kamu memesan."]
+  ]
+};
+
+const $=s=>document.querySelector(s);
+const wa=t=>`https://wa.me/${CONFIG.wa}?text=${encodeURIComponent(t)}`;
+const esc=s=>s.replace(/&/g,"&amp;");
+
+$("#services").innerHTML=CONFIG.services.map(s=>`<div class="card rv"><div class="ico">${s[0]}</div><h3>${esc(s[1])}</h3><p>${esc(s[2])}</p><a class="link" data-wa="${esc(s[1])}" target="_blank" rel="noopener">Tanya layanan ini →</a></div>`).join("");
+$("#steps").innerHTML=CONFIG.steps.map((s,i)=>`<div class="card step rv"><div class="n">${i+1}</div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join("");
+$("#plans").innerHTML=CONFIG.plans.map(p=>`<div class="card price rv${p.pop?" pop":""}">${p.pop?'<span class="badge">Paling Populer</span>':""}<div class="nm">${p.name}</div><div class="amt">${p.price}<small> / paket</small></div><div class="for">${p.note}</div><ul>${p.items.map(i=>`<li>${i}</li>`).join("")}</ul><a class="btn ${p.pop?"btn-p":"btn-o"}" data-wa="plan:${p.key}" target="_blank" rel="noopener">Pesan Paket Ini</a></div>`).join("");
+$("#why").innerHTML=CONFIG.why.map(w=>`<div class="card why rv"><div class="ico">${w[0]}</div><h3>${w[1]}</h3></div>`).join("");
+$("#port").innerHTML=CONFIG.PORTFOLIO.map(p=>`<div class="card rv"><h3>${p[0]}</h3><div class="ba"><div><b>Sebelum</b><div class="before">▶ ${p[1]}</div></div><span>→</span><div><b>Sesudah</b><div class="after"><i></i><i></i><i></i></div></div></div><p>${p[2]} siap unggah dengan subtitle &amp; efek visual.</p></div>`).join("");
+$("#testi").innerHTML=CONFIG.testi.map(t=>`<div class="card rv"><div class="stars">★★★★★</div><p>“${t[2]}”</p><div class="who"><div class="av">${t[0][0]}</div><div><b>${t[0]}</b><small>${t[1]}</small></div></div></div>`).join("");
+$("#faq").innerHTML=CONFIG.faq.map(f=>`<details class="rv"><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("");
+
+document.querySelectorAll("[data-wa]").forEach(a=>{
+  const k=a.dataset.wa; let m;
+  if(k.startsWith("plan:")) m=CONFIG.plans.find(p=>p.key===k.slice(5)).msg;
+  else m=CONFIG.msgs[k]||CONFIG.msgs.umum;
+  a.href=wa(m);
+});
+
+const menu=$("#menu");
+$("#burger").onclick=()=>menu.classList.toggle("open");
+menu.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>menu.classList.remove("open")));
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach((el,i)=>{el.style.transitionDelay=(i%3)*80+"ms";io.observe(el)});
+</script>
+</body>
+</html>
